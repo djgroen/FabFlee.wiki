@@ -1,5 +1,7 @@
 This is a quick reference page for those who work with FabFlee.
 
+The main tutorial for FabFlee is here: https://github.com/djgroen/FabFlee/blob/master/doc/Tutorial.md
+
 ## Doing a quick validation test
 You can update your Flee code remotely (assuming you're using the machine "eagle_hidalgo") using:
 
