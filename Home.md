@@ -7,7 +7,7 @@ You can update your Flee code remotely (assuming you're using the machine "eagle
 
 Next, you can perform a quick validation study using:
 
-`fabsim eagle_hidalgo validate_flee:mode=Parallel,cores=14`
+`fabsim eagle_hidalgo validate_flee:mode=Parallel,cores=4`
 
 This will run for a while, and validate your code against UNHCR data from the Mali, CAR, Burundi and South Sudan conflicts.
 
